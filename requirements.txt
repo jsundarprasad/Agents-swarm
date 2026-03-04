@@ -1,0 +1,6 @@
+streamlit
+PyPDF2
+langgraph_prebuilt
+langgraph-swarm
+langchain
+# add other dependencies as needed
